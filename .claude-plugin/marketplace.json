@@ -128,18 +128,6 @@
       }
     },
     {
-      "name": "qwen-mm-plugins-core",
-      "description": "Read and visualize any file (images, video, docs, 3D, and more), plus image tools — crop, annotate, extract frames — as MCP tools.",
-      "category": "multimodal",
-      "homepage": "https://github.com/QwenLM/Qwen-MM-Plugins/tree/HEAD/src/capabilities/core",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/QwenLM/Qwen-MM-Plugins.git",
-        "path": "src/capabilities/core",
-        "ref": "ad8139d58ebca5740df2be3a6871a2e9c1d31e36"
-      }
-    },
-    {
       "name": "code-review",
       "description": "Gemini CLI code-review extension — structured review of diffs and PRs (gemini-extension.json layout, installed as a skill bundle).",
       "category": "development",
